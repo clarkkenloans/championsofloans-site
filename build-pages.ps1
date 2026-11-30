@@ -57,8 +57,8 @@ $PAGES = @(
   @{slug='dpa-citrus-heights'; title='Citrus Heights Down Payment Assistance (2026 Guide) | PRMG'; desc='Down payment help for Citrus Heights buyers: the city first-time buyer program, SHRA, CalHFA, GSFA, and Chenoa. Check your eligibility free.'},
   @{slug='dpa-roseville'; title='Roseville Down Payment Assistance (2026 Guide) | PRMG'; desc='Down payment help for Roseville buyers: City of Roseville ownership programs, Placer County assistance, CalHFA, GSFA, and Chenoa. Check eligibility free.'},
   @{slug='dpa-folsom'; title='Folsom Down Payment Assistance (2026 Guide) | PRMG'; desc='Down payment help for Folsom buyers: CalHFA, GSFA, Chenoa, and Sacramento County options for a higher-priced market. Check your eligibility free.'},
-  @{slug='sacramento-sellers-price-vs-financing'; title='Sacramento Sellers: Price Cut vs Rate Buydown | PRMG'; desc='Before cutting your Sacramento home price, compare it with a seller credit, a permanent buydown, and a 2-1 buydown. See what a $10,000 budget does for buyers.'; ogimage='assets/blog-price-vs-financing.jpg'},
-  @{slug='nj-sellers-price-vs-payment'; title='New Jersey Sellers: Price Cut vs Rate Buydown | PRMG'; desc='Before reducing your New Jersey home price, compare it with a seller credit and rate buydowns. A $400,000 Burlington County example, with taxes factored in.'; ogimage='assets/blog-nj-price-vs-payment.jpg'}
+  @{slug='sacramento-sellers-price-vs-financing'; title='Sacramento Sellers: Price Cut vs Rate Buydown | PRMG'; desc='Before cutting your Sacramento home price, compare it with a seller credit, a permanent buydown, and a 2-1 buydown. See what a $10,000 budget does for buyers.'; ogimage='assets/blog-price-vs-financing.webp'},
+  @{slug='nj-sellers-price-vs-payment'; title='New Jersey Sellers: Price Cut vs Rate Buydown | PRMG'; desc='Before reducing your New Jersey home price, compare it with a seller credit and rate buydowns. A $400,000 Burlington County example, with taxes factored in.'; ogimage='assets/blog-nj-price-vs-payment.webp'}
 )
 
 # ---------- Structured data (JSON-LD) engine ----------
