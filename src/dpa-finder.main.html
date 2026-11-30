@@ -1,0 +1,214 @@
+<section class="page-hero">
+  <div class="container">
+    <span class="hashtag">#ChampionsofLoans</span>
+    <h1 style="margin-top:14px;">Down Payment Assistance Finder for Your Area</h1>
+    <div class="last-verified-badge" style="display:inline-flex;align-items:center;gap:8px;background:#eef5e6;border:1px solid #c8dfaf;color:#3d6322;padding:6px 12px;border-radius:8px;font-size:.82rem;font-weight:600;margin:14px 0;">
+      <span style="font-size:1rem;">✓</span> Verified against current available program guidelines
+    </div>
+    <p>PRMG offers 200+ standalone down payment assistance programs across the country, plus we cross-reference Down Payment Resource and Freddie Mac's DPA One database so no available program gets missed. The best fit depends on your income, credit profile, property location, and timeline.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-2">
+    <div>
+      <h2>What this tool shows</h2>
+      <ul style="line-height:1.9;color:var(--ink-soft);">
+        <li>Estimated minimum down payment</li>
+        <li>Programs that may match your eligibility</li>
+        <li>Monthly payment ranges</li>
+        <li>Next steps to move forward</li>
+      </ul>
+      <div class="compliance-note">Answer a few quick questions below to see what options may be available. Detailed results and personalized next steps are shown after submitting your information.</div>
+    </div>
+    <div>
+      <div class="alert-info"><strong>How long does this take?</strong><br/>About 60 seconds. We never ask for your Social Security number, exact credit score, or any sensitive financial data.</div>
+      <div style="margin-top:14px;font-size:.92rem;color:var(--ink-soft);">
+        <strong>Sample programs we frequently match clients to:</strong><br/>
+        CalHFA MyHome, Forgivable Equity Builder, Dream For All Shared Appreciation, GSFA Platinum, Sacramento SHRA, NJHMFA First-Time Homebuyer DPA, Atlanta AHA, San Diego SDHC FTHB, Houston HAP, Chicago / Cook County DPA, and 200+ more nationwide.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IN-HOUSE DPA SEARCH DATABASE ===== -->
+<section class="section section-bg" id="dpa-search">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Search Our DPA Database</span>
+      <h2>Find programs available in your area.</h2>
+      <p class="lead">We maintain our own continuously-updated database of standalone down payment assistance programs PRMG is approved to originate. Search by your state and city or county to see what may apply to you.</p>
+    </div>
+    <div class="dpa-search-shell">
+      <div class="dpa-search-row">
+        <div class="calc-input-group" style="margin-bottom:0;flex:1;min-width:220px;">
+          <label for="dpa-search-state">State</label>
+          <select id="dpa-search-state">
+            <option value="">All states</option>
+            <option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option>
+          </select>
+        </div>
+        <div class="calc-input-group" style="margin-bottom:0;flex:2;min-width:240px;">
+          <label for="dpa-search-area">City or County (optional)</label>
+          <input type="text" id="dpa-search-area" placeholder="e.g., Sacramento, Bergen County, Atlanta..." />
+        </div>
+        <div class="calc-input-group" style="margin-bottom:0;display:flex;align-items:flex-end;">
+          <button type="button" id="dpa-search-btn" class="btn btn-primary btn-lg" style="white-space:nowrap;">🔍 Search Programs</button>
+        </div>
+      </div>
+      <div id="dpa-results" class="dpa-results">
+        <div class="dpa-empty">Pick your state, optionally add a city or county, then click <strong>Search Programs</strong>. We'll surface every PRMG-approved program that matches your area.</div>
+      </div>
+      <div class="dpa-meta" id="dpa-meta"></div>
+    </div>
+    <div class="alert-info" style="margin-top:24px;">
+      <strong>Important:</strong> Eligibility depends on income, credit, first-time buyer status, and program funding availability. Programs listed are those PRMG is currently approved to originate. Some DPAs require lender participation agreements that may take additional time. We will confirm fundability and current funding status before any commitment.
+    </div>
+  </div>
+</section>
+
+<!-- ===== TARGETED LEAD CTA ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Want a Personalized Match?</span>
+      <h2>Send your info. We'll narrow your matched programs and price them out.</h2>
+      <p class="lead">A general database search is a starting point. Income limits, credit overlays, and funding cycles change often. Send the form below and we will return the programs that fit your specific situation, plus a side-by-side payment comparison.</p>
+    </div>
+    <form class="q-shell" data-dpa-q id="dpa-area-lead">
+      <div class="q-form-area">
+        <div class="q-step active">
+          <div class="split-2">
+            <div class="calc-input-group"><label>City or County You're Buying In</label><input type="text" required name="area" placeholder="e.g., Sacramento, CA or Bergen County, NJ" /></div>
+            <div class="calc-input-group"><label>State</label>
+              <select required name="state"><option value="">Select state...</option><option>California</option><option>Arizona</option><option>Colorado</option><option>Florida</option><option>Georgia</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Maryland</option><option>Minnesota</option><option>Nevada</option><option>New Jersey</option><option>North Carolina</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Texas</option><option>Utah</option><option>Virginia</option><option>Washington</option><option>Other</option></select>
+            </div>
+            <div class="calc-input-group"><label>Estimated Household Income</label>
+              <select required name="income"><option value="">Select...</option><option>Under $50,000</option><option>$50,000 - $75,000</option><option>$75,000 - $100,000</option><option>$100,000 - $150,000</option><option>$150,000 - $200,000</option><option>$200,000+</option></select>
+            </div>
+            <div class="calc-input-group"><label>Buying Timeline</label>
+              <select required name="timeline"><option value="">Select...</option><option>ASAP</option><option>1-3 months</option><option>3-6 months</option><option>Just researching</option></select>
+            </div>
+            <div class="calc-input-group"><label>Full Name</label><input type="text" required name="name" placeholder="First Last" /></div>
+            <div class="calc-input-group"><label>Email</label><input type="email" required name="email" placeholder="you@example.com" /></div>
+            <div class="calc-input-group" style="grid-column:1 / -1;"><label>Mobile Phone</label><input type="tel" required name="phone" placeholder="(916) 555-0123" /></div>
+          </div>
+          <div class="compliance-note" style="font-size:.78rem;">By clicking "Send My Matched Programs," you provide your express written consent for the #ChampionsofLoans Team of Paramount Residential Mortgage Group, Inc. (PRMG, NMLS #75243) and its affiliates to contact you at the phone number and email you provided - including by automatic telephone dialing systems, artificial or prerecorded voice messages, SMS/text messages, and email - regarding mortgage and down payment assistance options, even if your number is on a state or federal Do Not Call list. Consent is not a condition of any purchase or of receiving credit. Message and data rates may apply; message frequency varies. Reply STOP to opt out or HELP for help. This is not an application or a commitment to lend, and eligibility for any program is subject to credit, income, and underwriting review. See our <a href="disclosures.html">Disclosures</a> and <a href="https://www.prmg.net/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</div>
+          <div class="q-actions"><span></span><button class="btn btn-primary btn-lg" data-submit>Send My Matched Programs</button></div>
+        </div>
+      </div>
+      <div class="q-success" style="display:none;">
+        <h2>Got it. Pulling your matched programs now.</h2>
+        <p>We'll cross-check Down Payment Resource, Freddie Mac DPA One, and PRMG's approved list, then send you only the programs that match your area and situation.</p>
+        <a href="https://calendly.com/kenjrloans" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Schedule a Call</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== ELIGIBILITY QUESTIONNAIRE ===== -->
+<section class="section section-bg">
+  <div class="container">
+    <form class="q-shell" data-dpa-q id="dpa-q" novalidate>
+      <div class="q-form-area">
+        <div class="q-progress" aria-hidden="true"><div class="seg active"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div>
+
+        <div class="q-step active" data-step="1"><span class="kbd-pill">Step 1 of 9</span><h2>Are you buying a primary residence?</h2><p class="help">Most DPA programs require the home to be your primary residence, but we'll still help if it's not.</p>
+          <div class="q-options" role="radiogroup"><label><input type="radio" name="primary" value="yes" /> <span>Yes</span></label><label><input type="radio" name="primary" value="no" /> <span>No</span></label><label><input type="radio" name="primary" value="unsure" /> <span>Not sure</span></label></div>
+          <div class="q-actions"><span></span><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="2"><span class="kbd-pill">Step 2 of 9</span><h2>When are you planning to buy?</h2><p class="help">This helps us prioritize your request and lock in the right program windows.</p>
+          <div class="q-options" role="radiogroup"><label><input type="radio" name="timeline" value="asap" /> <span>ASAP</span></label><label><input type="radio" name="timeline" value="1-3" /> <span>1-3 months</span></label><label><input type="radio" name="timeline" value="3-6" /> <span>3-6 months</span></label><label><input type="radio" name="timeline" value="research" /> <span>Just researching</span></label></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="3"><span class="kbd-pill">Step 3 of 9</span><h2>What state and area are you buying in?</h2><p class="help">Many DPA programs are county- or city-specific. This helps us match you to the right programs nationwide.</p>
+          <div class="calc-input-group" style="margin-top:8px;"><label for="dpa-area2">City, County &amp; State</label><input id="dpa-area2" name="county" type="text" required placeholder="e.g., Sacramento, CA or Travis County, TX" /></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="4"><span class="kbd-pill">Step 4 of 9</span><h2>Have you owned a home in the last 3 years?</h2><p class="help">Many programs require first-time-buyer status, which usually means no ownership in the past 3 years.</p>
+          <div class="q-options" role="radiogroup"><label><input type="radio" name="firsttime" value="no" /> <span>No</span></label><label><input type="radio" name="firsttime" value="yes" /> <span>Yes</span></label><label><input type="radio" name="firsttime" value="unsure" /> <span>Not sure</span></label></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="5"><span class="kbd-pill">Step 5 of 9</span><h2>Estimated purchase price range?</h2><p class="help">A ballpark is fine - we'll refine this with you on the call.</p>
+          <div class="q-options" role="radiogroup"><label><input type="radio" name="price" value="u400" /> <span>Under $400K</span></label><label><input type="radio" name="price" value="400-600" /> <span>$400K - $600K</span></label><label><input type="radio" name="price" value="600-800" /> <span>$600K - $800K</span></label><label><input type="radio" name="price" value="800+" /> <span>$800K+</span></label><label><input type="radio" name="price" value="unsure" /> <span>Not sure</span></label></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="6"><span class="kbd-pill">Step 6 of 9</span><h2>Estimated credit score range?</h2><p class="help">A range is all we need - we never ask for an exact score.</p>
+          <div class="q-options" role="radiogroup"><label><input type="radio" name="credit" value="740+" /> <span>740+</span></label><label><input type="radio" name="credit" value="700-739" /> <span>700-739</span></label><label><input type="radio" name="credit" value="660-699" /> <span>660-699</span></label><label><input type="radio" name="credit" value="620-659" /> <span>620-659</span></label><label><input type="radio" name="credit" value="u620" /> <span>Below 620</span></label><label><input type="radio" name="credit" value="unsure" /> <span>Not sure</span></label></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="7"><span class="kbd-pill">Step 7 of 9</span><h2>Estimated combined household income?</h2><p class="help">DPA eligibility is heavily based on household income vs. area limits.</p>
+          <div class="calc-input-group"><label for="dpa-income">Household Income</label><select id="dpa-income" name="income" required><option value="">Select a range...</option><option>Under $50,000</option><option>$50,000 - $75,000</option><option>$75,000 - $100,000</option><option>$100,000 - $125,000</option><option>$125,000 - $150,000</option><option>$150,000 - $200,000</option><option>$200,000 - $250,000</option><option>$250,000+</option><option>Not sure</option></select></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="8"><span class="kbd-pill">Step 8 of 9</span><h2>Approximate funds available for purchase?</h2><p class="help">Savings, gift funds, or assets you could use toward down payment and closing.</p>
+          <div class="q-options" role="radiogroup"><label><input type="radio" name="savings" value="u5" /> <span>Under $5,000</span></label><label><input type="radio" name="savings" value="5-15" /> <span>$5,000 - $15,000</span></label><label><input type="radio" name="savings" value="15-30" /> <span>$15,000 - $30,000</span></label><label><input type="radio" name="savings" value="30+" /> <span>$30,000+</span></label><label><input type="radio" name="savings" value="unsure" /> <span>Not sure</span></label></div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary" data-next>Continue</button></div>
+        </div>
+
+        <div class="q-step" data-step="9"><span class="kbd-pill">Final Step</span><h2>Where should we send your eligible programs?</h2><p class="help">A licensed mortgage advisor will review your answers and send your personalized options shortly.</p>
+          <div class="calc-input-group"><label for="dpa-name">Full Name</label><input id="dpa-name" name="name" type="text" required placeholder="First Last" /></div>
+          <div class="calc-input-group"><label for="dpa-email">Email Address</label><input id="dpa-email" name="email" type="email" required placeholder="you@example.com" /></div>
+          <div class="calc-input-group"><label for="dpa-phone">Mobile Phone</label><input id="dpa-phone" name="phone" type="tel" required placeholder="(916) 555-0123" /></div>
+          <div class="compliance-note" style="font-size:.78rem;">By submitting, you agree to be contacted by the #ChampionsofLoans Team of PRMG regarding your inquiry. This is not an application or commitment to lend. Estimated eligibility is based on your responses; final program qualification requires full underwriting review.</div>
+          <div class="q-actions"><button class="btn btn-outline btn-back" data-back>Back</button><button class="btn btn-primary btn-lg" data-submit>See My Eligible Programs</button></div>
+        </div>
+      </div>
+
+      <div class="q-success" style="display:none;">
+        <span class="kbd-pill">Submission Received</span>
+        <h2>Thanks! Based on your answers, you may qualify for multiple assistance programs.</h2>
+        <p>A mortgage advisor will review your information and send your personalized options shortly. In the meantime, book a strategy call to talk it through directly.</p>
+        <div class="flex-row" style="justify-content:center;margin:20px 0;"><a href="https://calendly.com/kenjrloans" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Schedule Strategy Call</a><a href="buying-power.html" class="btn btn-outline btn-lg">Run Buying Power</a></div>
+        <div class="compliance"><strong>Compliance reminder:</strong> Eligibility is preliminary and based on the information you provided. You may qualify for one or more programs subject to credit, income, and underwriting review. Final approval is not guaranteed and requires a full mortgage application.</div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== WHY THIS MATTERS ===== -->
+<section class="section">
+  <div class="container split-2">
+    <div>
+      <h2>Why down payment assistance matters</h2>
+      <p>The biggest reason buyers think they can't afford a home is the down payment. But states, county housing authorities, and lender-funded programs offer real assistance - sometimes covering the full down payment and a portion of closing costs.</p>
+      <p>The catch: each program has different rules around income, location, credit, and first-time buyer status. Stacking the wrong programs together (or applying through the wrong loan type) is the #1 reason buyers get denied DPA.</p>
+      <p>That's where strategy matters. We sit on top of these programs daily and know which ones are still funded, which lender overlays apply, and which combinations actually work.</p>
+    </div>
+    <div>
+      <h2>Common questions</h2>
+      <p><strong>Do I need to be a first-time buyer?</strong><br/>For most programs, yes - but "first-time" usually just means you haven't owned in the last 3 years.</p>
+      <p><strong>Do I have to pay the assistance back?</strong><br/>Some programs are forgivable, some are deferred (no payment until sale or refinance), and some are silent seconds with no monthly payment.</p>
+      <p><strong>Can I combine DPA with FHA, VA, or conventional?</strong><br/>Often yes. We layer programs the right way to maximize your benefit.</p>
+      <p><strong>Will DPA delay my closing?</strong><br/>Done correctly, no. We submit DPA paperwork in parallel with the main loan file.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFICIAL SOURCES ===== -->
+<section class="section section-bg">
+  <div class="container" style="max-width:900px;">
+    <div class="section-head"><span class="eyebrow">Verify Directly</span><h2>Official program sources</h2><p class="lead">Verify current guidelines, income limits, purchase price limits, and funding availability directly with the issuing agencies.</p></div>
+    <ul style="line-height:2;color:var(--steel);font-size:.95rem;columns:2;column-gap:30px;">
+      <li><a href="https://www.calhfa.ca.gov/homebuyer/programs/index.htm" target="_blank" rel="noopener nofollow">CalHFA MyHome</a></li>
+      <li><a href="https://www.calhfa.ca.gov/dream/index.htm" target="_blank" rel="noopener nofollow">CalHFA Dream For All</a></li>
+      <li><a href="https://www.gsfahome.org/" target="_blank" rel="noopener nofollow">GSFA Platinum</a></li>
+      <li><a href="https://www.shra.org/" target="_blank" rel="noopener nofollow">Sacramento SHRA</a></li>
+      <li><a href="https://chenoafund.org/" target="_blank" rel="noopener nofollow">Chenoa Fund</a></li>
+      <li><a href="https://www.njhousing.gov/" target="_blank" rel="noopener nofollow">NJHMFA</a></li>
+      <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener nofollow">CFPB Homebuyer Guide</a></li>
+      <li><a href="https://www.hud.gov/topics/buying_a_home" target="_blank" rel="noopener nofollow">HUD Homebuyer Resources</a></li>
+    </ul>
+    <div class="compliance" style="margin-top:18px;"><strong>DPA Disclaimer:</strong> Down payment assistance programs may have income limits, purchase price limits, location restrictions, repayment requirements, funding availability limits, and other eligibility requirements. Program availability and terms may change. This content is for educational purposes only and is not a commitment to lend.</div>
+  </div>
+</section>
+
+<script src="assets/dpa-data.js?v=3"></script>
+<script src="assets/dpa-finder.js?v=3"></script>

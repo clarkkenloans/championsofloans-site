@@ -1,0 +1,22 @@
+# Cloudflare / build artifacts
+.wrangler/
+node_modules/
+*.zip
+*.log
+
+# Secrets / environment (should never be committed)
+.env
+.env.*
+.dev.vars
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / backup
+*.bak
+*-backup/
+*-backup-*/
+
+# Note: dist/ is intentionally TRACKED so history records exactly what was deployed.

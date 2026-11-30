@@ -1,0 +1,195 @@
+<section class="page-hero"><div class="container"><span class="eyebrow">Free Tools</span><h1>Mortgage Calculators</h1><p>Nine free calculators to run real numbers before you decide - payment, affordability, buying power, refinance, rent vs buy, buy now vs wait, VA, DSCR, and seller net proceeds.</p></div></section>
+<div class="container"><div class="breadcrumbs"><a href="/">Home</a> / Calculators</div></div>
+<section class="section" style="padding-top:18px;"><div class="container">
+  <div class="alert-info" role="note" style="margin-bottom:20px;"><strong>Important - please read:</strong> These calculators are free educational tools that produce estimates only. Any pre-filled interest rate or figure is an illustrative example, not a rate quote, an offer or advertisement of credit terms, an Annual Percentage Rate (APR), a Loan Estimate, or a commitment to lend. Results do not include all costs and may differ materially from your actual loan. Your real rate, APR, monthly payment, mortgage insurance, taxes, fees, and program eligibility depend on your credit, income, assets, the property, your loan program, market conditions, and full underwriting approval. For personalized, official numbers, <a href="meet-the-team.html">request a quote from a licensed loan officer</a>. Equal Housing Opportunity. PRMG NMLS #75243.</div>
+  <div class="alert-info" role="note" style="margin-bottom:20px;border-left-color:var(--accent);"><strong>New - Rates went up?</strong> Our <a href="rate-vs-price.html">Rate vs Price calculator</a> shows what the payment you liked buys at today's rate, and how a seller credit or discount points can buy the rate back down permanently.</div>
+  <div class="alert-info" role="note" style="margin-bottom:20px;border-left-color:var(--accent);"><strong>New - Moving up?</strong> Our <a href="buy-before-you-sell.html">Buy Before You Sell calculator</a> shows whether your current equity can cover the next home's down payment and carry both mortgages until your current home sells.</div>
+  <div class="calc-tabs">
+    <button class="calc-tab active" data-calc="pmt">💵 Payment</button>
+    <button class="calc-tab" data-calc="aff">📈 Affordability</button>
+    <button class="calc-tab" data-calc="bp">🏦 Buying Power</button>
+    <button class="calc-tab" data-calc="refi">📉 Refinance</button>
+    <button class="calc-tab" data-calc="rvb">⚖️ Rent vs Buy</button>
+    <button class="calc-tab" data-calc="bnw">⏳ Buy Now vs Wait</button>
+    <button class="calc-tab" data-calc="va">🎖️ VA Loan</button>
+    <button class="calc-tab" data-calc="dscr">📊 DSCR</button>
+    <button class="calc-tab" data-calc="snp">🏷️ Seller Net</button>
+  </div>
+
+  <div class="calc-panel active" data-panel="pmt"><div id="pmt-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Home Price</label><input type="number" id="pmt-price" value="525000"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="pmt-down" value="26250"></div>
+      <div class="calc-input-group"><label>Interest Rate (%)</label><input type="number" id="pmt-rate" value="6.5" step="0.001"></div>
+      <div class="calc-input-group"><label>Loan Term (years)</label><input type="number" id="pmt-term" value="30"></div>
+      <div class="calc-input-group"><label>Annual Property Tax ($)</label><input type="number" id="pmt-tax" value="5775"></div>
+      <div class="calc-input-group"><label>Annual Insurance ($)</label><input type="number" id="pmt-ins" value="1838"></div>
+      <div class="calc-input-group"><label>Monthly HOA ($)</label><input type="number" id="pmt-hoa" value="0"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="pmt-out-total">$0</div><div class="lbl">Estimated Monthly Payment</div></div>
+      <div class="calc-line"><span>Principal &amp; Interest</span><strong id="pmt-out-pi">$0</strong></div>
+      <div class="calc-line"><span>Property Tax</span><strong id="pmt-out-tax">$0</strong></div>
+      <div class="calc-line"><span>Insurance</span><strong id="pmt-out-ins">$0</strong></div>
+      <div class="calc-line"><span>HOA</span><strong id="pmt-out-hoa">$0</strong></div>
+      <div class="calc-line"><span>PMI (if applicable)</span><strong id="pmt-out-pmi">$0</strong></div>
+      <div class="calc-line"><span>Loan Amount</span><strong id="pmt-out-loan">$0</strong></div>
+      <p class="calc-disclaimer">Estimates only. Not a commitment to lend.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="aff"><div id="aff-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Gross Monthly Income ($)</label><input type="number" id="aff-income" value="9000"></div>
+      <div class="calc-input-group"><label>Monthly Debts ($)</label><input type="number" id="aff-debts" value="600"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="aff-down" value="30000"></div>
+      <div class="calc-input-group"><label>Interest Rate (%)</label><input type="number" id="aff-rate" value="6.5" step="0.001"></div>
+      <div class="calc-input-group"><label>Max DTI (%)</label><input type="number" id="aff-dti" value="45"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="aff-out-price">$0</div><div class="lbl">Estimated Home Price You Can Afford</div></div>
+      <div class="calc-line"><span>Max Monthly Housing Budget</span><strong id="aff-out-payment">$0</strong></div>
+      <p class="calc-disclaimer">Assumes taxes + insurance ~ 1.45% of price annually. Estimates only.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="bp"><div id="bp-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>State</label><select id="bp-state"><option value="CA" selected>California</option><option value="NV">Nevada</option><option value="OR">Oregon</option><option value="AZ">Arizona</option><option value="TX">Texas</option><option value="WA">Washington</option><option value="FL">Florida</option><option value="NJ">New Jersey</option><option value="GA">Georgia</option></select></div>
+      <div class="calc-input-group"><label>Gross Monthly Income ($)</label><input type="number" id="bp-income" value="9000"></div>
+      <div class="calc-input-group"><label>Monthly Debts ($)</label><input type="number" id="bp-debts" value="600"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="bp-down" value="30000"></div>
+      <div class="calc-input-group"><label>Interest Rate (%)</label><input type="number" id="bp-rate" value="6.5" step="0.001"></div>
+      <div class="calc-input-group"><label>Loan Term (years)</label><input type="number" id="bp-term" value="30"></div>
+      <div class="calc-input-group"><label>Max DTI (%)</label><input type="number" id="bp-dti" value="45"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="bp-out-price">$0</div><div class="lbl">Estimated Max Purchase Price <span id="bp-tax-label"></span></div></div>
+      <div class="calc-line"><span>Total Monthly Payment</span><strong id="bp-out-payment">$0</strong></div>
+      <div class="calc-line"><span>Principal &amp; Interest</span><strong id="bp-out-pi">$0</strong></div>
+      <div class="calc-line"><span>Property Tax</span><strong id="bp-out-tax">$0</strong></div>
+      <div class="calc-line"><span>Insurance</span><strong id="bp-out-ins">$0</strong></div>
+      <div class="calc-line"><span>PMI</span><strong id="bp-out-pmi">$0</strong></div>
+      <div class="calc-line"><span>Loan Amount</span><strong id="bp-out-loan">$0</strong></div>
+      <p class="calc-disclaimer">State-aware property-tax estimate (PRMG table). Not a commitment to lend.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="refi"><div id="refi-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Current Loan Balance ($)</label><input type="number" id="refi-balance" value="450000"></div>
+      <div class="calc-input-group"><label>Current Monthly Payment - P&amp;I ($)</label><input type="number" id="refi-current-payment" value="3000"></div>
+      <div class="calc-input-group"><label>New Interest Rate (%)</label><input type="number" id="refi-new-rate" value="5.75" step="0.001"></div>
+      <div class="calc-input-group"><label>New Term (years)</label><input type="number" id="refi-new-term" value="30"></div>
+      <div class="calc-input-group"><label>Estimated Closing Costs ($)</label><input type="number" id="refi-costs" value="6000"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="refi-out-savings">$0</div><div class="lbl">Estimated Monthly Savings</div></div>
+      <div class="calc-line"><span>New Monthly Payment (P&amp;I)</span><strong id="refi-out-newpay">$0</strong></div>
+      <div class="calc-line"><span>Annual Savings</span><strong id="refi-out-annual">$0</strong></div>
+      <div class="calc-line"><span>Break-Even on Costs</span><strong id="refi-out-breakeven">-</strong></div>
+      <p class="calc-disclaimer">Estimates only. Actual savings depend on full underwriting.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="rvb"><div id="rvb-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Current Monthly Rent ($)</label><input type="number" id="rvb-rent" value="2400"></div>
+      <div class="calc-input-group"><label>Home Price ($)</label><input type="number" id="rvb-price" value="525000"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="rvb-down" value="30000"></div>
+      <div class="calc-input-group"><label>Interest Rate (%)</label><input type="number" id="rvb-rate" value="6.5" step="0.001"></div>
+      <div class="calc-input-group"><label>Years You'll Stay</label><input type="number" id="rvb-years" value="7"></div>
+      <div class="calc-input-group"><label>Annual Appreciation (%)</label><input type="number" id="rvb-appreciation" value="4" step="0.1"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="rvb-out-savings">$0</div><div class="lbl">Estimated Benefit of Buying vs Renting</div></div>
+      <div class="calc-line"><span>Total Rent Paid</span><strong id="rvb-out-rent">$0</strong></div>
+      <div class="calc-line"><span>Total Cost of Owning</span><strong id="rvb-out-own-cost">$0</strong></div>
+      <div class="calc-line"><span>Equity Built</span><strong id="rvb-out-equity">$0</strong></div>
+      <div class="calc-line"><span>Net Cost of Owning</span><strong id="rvb-out-net">$0</strong></div>
+      <p class="calc-disclaimer">Uses ~1.1% tax + 0.35% insurance assumptions. Estimates only.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="bnw"><div id="bnw-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Home Price Today ($)</label><input type="number" id="bnw-price" value="525000"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="bnw-down" value="30000"></div>
+      <div class="calc-input-group"><label>Rate If You Buy Now (%)</label><input type="number" id="bnw-rate-now" value="6.5" step="0.001"></div>
+      <div class="calc-input-group"><label>Expected Rate If You Wait (%)</label><input type="number" id="bnw-rate-future" value="6.0" step="0.001"></div>
+      <div class="calc-input-group"><label>Annual Appreciation (%)</label><input type="number" id="bnw-appr" value="4" step="0.1"></div>
+      <div class="calc-input-group"><label>Years You'd Wait</label><input type="number" id="bnw-wait" value="2"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="bnw-out-equity">$0</div><div class="lbl">Equity You'd Gain By Buying Now</div></div>
+      <div class="calc-line"><span>Payment If You Buy Now (P&amp;I)</span><strong id="bnw-out-now-pay">$0</strong></div>
+      <div class="calc-line"><span>Payment If You Wait (P&amp;I)</span><strong id="bnw-out-future-pay">$0</strong></div>
+      <div class="calc-line"><span>Future Home Price</span><strong id="bnw-out-future-price">$0</strong></div>
+      <div class="calc-line"><span>Payment Difference</span><strong id="bnw-out-diff">$0</strong></div>
+      <p class="calc-disclaimer">Illustrative only. Markets and rates are unpredictable.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="va"><div id="va-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Home Price ($)</label><input type="number" id="va-price" value="525000"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="va-down" value="0"></div>
+      <div class="calc-input-group"><label>Interest Rate (%)</label><input type="number" id="va-rate" value="6.25" step="0.001"></div>
+      <div class="calc-input-group"><label>Loan Term (years)</label><input type="number" id="va-term" value="30"></div>
+      <div class="calc-input-group"><label>VA Loan Use</label><select id="va-use"><option value="first">First use</option><option value="subsequent">Subsequent use</option></select></div>
+      <div class="calc-input-group"><label>Annual Property Tax ($)</label><input type="number" id="va-tax" value="5775"></div>
+      <div class="calc-input-group"><label>Annual Insurance ($)</label><input type="number" id="va-ins" value="1838"></div>
+      <div class="calc-input-group"><label><input type="checkbox" id="va-disability"> Exempt from funding fee (VA disability)</label></div>
+      <div class="calc-input-group"><label><input type="checkbox" id="va-roll" checked> Roll funding fee into loan</label></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="va-out-total">$0</div><div class="lbl">Estimated Monthly Payment</div></div>
+      <div class="calc-line"><span>Principal &amp; Interest</span><strong id="va-out-pi">$0</strong></div>
+      <div class="calc-line"><span>Property Tax</span><strong id="va-out-tax">$0</strong></div>
+      <div class="calc-line"><span>Insurance</span><strong id="va-out-ins">$0</strong></div>
+      <div class="calc-line"><span>VA Funding Fee</span><strong id="va-out-fee">$0</strong> <span id="va-out-fee-pct" style="color:#999;"></span></div>
+      <div class="calc-line"><span>Total Loan Amount</span><strong id="va-out-loan">$0</strong></div>
+      <p class="calc-disclaimer">No monthly PMI on VA loans. Estimates only.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="dscr"><div id="dscr-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Monthly Market Rent ($)</label><input type="number" id="dscr-rent" value="3200"></div>
+      <div class="calc-input-group"><label>Property Price ($)</label><input type="number" id="dscr-price" value="450000"></div>
+      <div class="calc-input-group"><label>Down Payment ($)</label><input type="number" id="dscr-down" value="112500"></div>
+      <div class="calc-input-group"><label>Interest Rate (%)</label><input type="number" id="dscr-rate" value="7.25" step="0.001"></div>
+      <div class="calc-input-group"><label>Loan Term (years)</label><input type="number" id="dscr-term" value="30"></div>
+      <div class="calc-input-group"><label>Annual Property Tax ($)</label><input type="number" id="dscr-tax" value="4950"></div>
+      <div class="calc-input-group"><label>Annual Insurance ($)</label><input type="number" id="dscr-ins" value="1575"></div>
+      <div class="calc-input-group"><label>Monthly HOA ($)</label><input type="number" id="dscr-hoa" value="0"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="dscr-out-dscr">0.00</div><div class="lbl">DSCR (Rent ÷ PITIA)</div></div>
+      <div class="calc-line"><span>Tier</span><strong id="dscr-out-tier">-</strong></div>
+      <div class="calc-line"><span>Monthly Rent</span><strong id="dscr-out-rent">$0</strong></div>
+      <div class="calc-line"><span>Principal &amp; Interest</span><strong id="dscr-out-pi">$0</strong></div>
+      <div class="calc-line"><span>Total PITIA Payment</span><strong id="dscr-out-piti">$0</strong></div>
+      <p class="calc-disclaimer">DSCR ≥ 1.0 generally qualifies; ≥ 1.25 earns best pricing. Estimates only.</p>
+    </div>
+  </div></div>
+
+  <div class="calc-panel" data-panel="snp"><div id="snp-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label>Expected Sale Price ($)</label><input type="number" id="snp-price" value="600000"></div>
+      <div class="calc-input-group"><label>Remaining Mortgage Balance ($)</label><input type="number" id="snp-mortgage" value="350000"></div>
+      <div class="calc-input-group"><label>Agent Commission (%)</label><input type="number" id="snp-agent" value="5" step="0.1"></div>
+      <div class="calc-input-group"><label>Closing Costs (%)</label><input type="number" id="snp-closing" value="1.5" step="0.1"></div>
+      <div class="calc-input-group"><label>Repairs / Concessions ($)</label><input type="number" id="snp-repairs" value="0"></div>
+      <div class="calc-input-group"><label>Other Costs ($)</label><input type="number" id="snp-other" value="0"></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="snp-out-net">$0</div><div class="lbl">Estimated Net Proceeds</div></div>
+      <div class="calc-line"><span>Agent Commission</span><strong id="snp-out-agent">$0</strong></div>
+      <div class="calc-line"><span>Closing Costs</span><strong id="snp-out-closing">$0</strong></div>
+      <div class="calc-line"><span>Total Selling Costs</span><strong id="snp-out-totalcosts">$0</strong></div>
+      <p class="calc-disclaimer">Estimate of cash to you at closing. Does not include prorations or payoff interest.</p>
+    </div>
+  </div></div>
+
+</div></section>

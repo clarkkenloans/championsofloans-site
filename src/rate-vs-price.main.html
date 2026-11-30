@@ -1,0 +1,255 @@
+<section class="page-hero"><div class="container"><span class="eyebrow">Rate vs Price</span><h1>Rates Went Up. Now What?</h1><p>You liked the payment on a home at a lower rate. See what that same payment buys at today's rate, what the higher rate really costs you each month, and how a seller credit or discount points can buy the rate back down permanently.</p></div></section>
+<div class="container"><div class="breadcrumbs"><a href="/">Home</a> / <a href="calculators.html">Calculators</a> / Rate vs Price</div></div>
+<section class="section" style="padding-top:18px;"><div class="container" style="max-width:1080px;">
+  <div class="alert-info" role="note" style="margin-bottom:20px;"><strong>Important - please read:</strong> This is a free educational tool that produces estimates only. Any pre-filled interest rate, point cost, or figure is an illustrative example, not a rate quote, an offer or advertisement of credit terms, an Annual Percentage Rate (APR), a Loan Estimate, or a commitment to lend. The cost of discount points changes daily with the market and varies by loan program. Seller credit limits are general program guidelines and may differ for your loan. Your actual rate, APR, payment, mortgage insurance, taxes, fees, and program eligibility depend on your credit, income, assets, the property, your loan program, and full underwriting approval. For personalized, official numbers, <a href="meet-the-team.html">request a quote from a licensed loan officer</a>. Equal Housing Opportunity. PRMG NMLS #75243.</div>
+
+<style>
+.rvp-wrap{grid-template-columns:1.05fr .95fr}
+.rvp-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rvp-row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.rvp-dp{display:grid;grid-template-columns:1fr 90px;gap:8px}
+.rvp-sub{border-top:1px dashed var(--border);margin-top:6px;padding-top:12px}
+.rvp-check{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.9rem;margin:6px 0 12px}
+.rvp-check input{width:18px;height:18px}
+.rvp-h2{font-size:1.45rem;font-weight:800;margin:40px 0 6px;color:var(--prmg-navy)}
+.rvp-lead{color:var(--ink-soft);margin:0 0 18px;font-size:.98rem}
+.rvp-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.rvp-col{background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px 16px;box-shadow:0 6px 18px rgba(0,0,0,.05);position:relative}
+.rvp-col.base{border:2px solid var(--green)}
+.rvp-col.today{border:2px solid var(--accent)}
+.rvp-tag{position:absolute;top:-11px;left:14px;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:20px;background:var(--steel);color:#fff}
+.rvp-col.base .rvp-tag{background:var(--green)}
+.rvp-col.today .rvp-tag{background:var(--accent)}
+.rvp-rate{font-size:1.05rem;font-weight:800;color:var(--ink-soft);margin-top:4px}
+.rvp-price{font-size:1.65rem;font-weight:900;color:var(--prmg-blue);margin:4px 0 2px}
+.rvp-price-lbl{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:10px}
+.rvp-col .calc-line{font-size:.86rem;padding:4px 0}
+.rvp-delta{margin-top:10px;padding-top:10px;border-top:1px dashed var(--tan);font-size:.86rem;font-weight:700;color:var(--accent)}
+.rvp-delta.pos{color:var(--green)}
+.rvp-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.rvp-opt{background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 20px;box-shadow:0 8px 24px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.rvp-opt h3{margin:0 0 4px;font-size:1.08rem;color:var(--prmg-navy)}
+.rvp-opt .num{font-size:1.9rem;font-weight:900;color:var(--prmg-blue);margin:6px 0 0}
+.rvp-opt .num.warn{color:var(--accent)}
+.rvp-opt .num.good{color:var(--green)}
+.rvp-opt .lbl{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:12px}
+.rvp-opt .calc-line{font-size:.88rem}
+.rvp-note{font-size:.8rem;color:var(--ink-soft);margin-top:auto;padding-top:12px;line-height:1.45}
+.rvp-badge{display:inline-block;font-size:.76rem;font-weight:800;border-radius:20px;padding:4px 10px;margin-top:8px}
+.rvp-badge.ok{background:#e9f3e1;color:#3e6b25}
+.rvp-badge.no{background:#fbe9e2;color:#9a4a2f}
+.rvp-vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rvp-vs .rvp-opt.win{border:2px solid var(--green)}
+.rvp-verdict{background:var(--prmg-navy);color:#fff;border-radius:14px;padding:18px 22px;margin-top:16px;font-size:1rem;line-height:1.5}
+.rvp-verdict strong{color:#ffd9c7}
+.rvp-steps{background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin-top:22px}
+.rvp-steps h3{margin:0 0 10px;font-size:1.05rem;color:var(--prmg-navy)}
+.rvp-steps ol{margin:0;padding-left:20px;font-size:.93rem;line-height:1.6;color:var(--ink-soft)}
+@media(max-width:820px){.rvp-wrap,.rvp-vs,.rvp-row3{grid-template-columns:1fr}}
+</style>
+
+  <div id="rvp-calc" class="calc-wrap rvp-wrap">
+    <div>
+      <div class="calc-input-group"><label>Home price you liked ($)</label><input type="number" id="rvp-price" value="700000" step="1000"></div>
+      <div class="calc-input-group"><label>Down payment</label><div class="rvp-dp"><input type="number" id="rvp-down" value="20" step="0.5"><select id="rvp-down-unit"><option value="pct" selected>%</option><option value="usd">$</option></select></div></div>
+      <div class="rvp-row">
+        <div class="calc-input-group"><label>Rate when you liked the payment (%)</label><input type="number" id="rvp-rate0" value="6.5" step="0.125"></div>
+        <div class="calc-input-group"><label>Today's rate (%)</label><input type="number" id="rvp-rate1" value="7.5" step="0.125"></div>
+      </div>
+      <div class="rvp-row3">
+        <div class="calc-input-group"><label>Rate step per column (%)</label><input type="number" id="rvp-step" value="0.5" step="0.125" min="0.125"></div>
+        <div class="calc-input-group"><label>Loan term (years)</label><input type="number" id="rvp-term" value="30" min="5" max="40"></div>
+        <div class="calc-input-group"><label>Loan type</label><select id="rvp-type"><option value="conv" selected>Conventional</option><option value="fha">FHA</option><option value="va">VA</option><option value="usda">USDA</option></select></div>
+      </div>
+      <div class="calc-input-group"><label>Discount points to lower the rate by 0.25%</label><input type="number" id="rvp-pts" value="1" step="0.125" min="0"><div style="font-size:.76rem;color:#888;margin-top:4px;">Rule of thumb: about 1 point (1% of the loan) per 0.25% of rate. Actual pricing varies daily and by program.</div></div>
+      <div class="rvp-sub">
+        <label class="rvp-check"><input type="checkbox" id="rvp-inc" checked> Include property tax, insurance and HOA in the payment</label>
+        <div class="rvp-row3" id="rvp-piti-fields">
+          <div class="calc-input-group"><label>Property tax (%/yr)</label><input type="number" id="rvp-tax" value="1.25" step="0.05"></div>
+          <div class="calc-input-group"><label>Home insurance ($/yr)</label><input type="number" id="rvp-ins" value="1800" step="100"></div>
+          <div class="calc-input-group"><label>HOA ($/mo)</label><input type="number" id="rvp-hoa" value="0" step="25"></div>
+        </div>
+      </div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="rvp-out-target">$0</div><div class="lbl" id="rvp-out-target-lbl">The payment you liked</div></div>
+      <div class="calc-line"><span>Loan amount</span><strong id="rvp-out-loan">$0</strong></div>
+      <div class="calc-line"><span>Principal &amp; interest</span><strong id="rvp-out-pi">$0</strong></div>
+      <div class="calc-line rvp-piti-line"><span>Property tax</span><strong id="rvp-out-tax">$0</strong></div>
+      <div class="calc-line rvp-piti-line"><span>Insurance</span><strong id="rvp-out-ins">$0</strong></div>
+      <div class="calc-line rvp-piti-line"><span>HOA</span><strong id="rvp-out-hoa">$0</strong></div>
+      <div class="calc-headline" style="margin-top:14px;padding-top:14px;border-top:1px dashed var(--tan);border-bottom:0;padding-bottom:0;margin-bottom:0;"><div class="big" id="rvp-out-today" style="color:var(--accent);">$0</div><div class="lbl" id="rvp-out-today-lbl">Same home at today's rate</div><div id="rvp-out-today-delta" style="font-weight:800;color:var(--accent);margin-top:6px;">+$0 per month</div></div>
+      <p class="calc-disclaimer">Estimates only. Payment excludes mortgage insurance. Not a commitment to lend.</p>
+    </div>
+  </div>
+
+  <h2 class="rvp-h2">Same payment, different price</h2>
+  <p class="rvp-lead" id="rvp-cols-lead">Each column keeps your monthly payment roughly the same and shows the purchase price that gets you there as the rate climbs.</p>
+  <div class="rvp-cols" id="rvp-cols"></div>
+
+  <h2 class="rvp-h2">Three ways to handle the higher rate</h2>
+  <p class="rvp-lead">Every buyer in a rising-rate market picks one of these, whether they realize it or not.</p>
+  <div class="rvp-opts">
+    <div class="rvp-opt">
+      <h3>1. Keep the home, accept the payment</h3>
+      <div class="num warn" id="rvp-o1-mo">+$0</div><div class="lbl">More per month</div>
+      <div class="calc-line"><span>Payment at today's rate</span><strong id="rvp-o1-pmt">$0</strong></div>
+      <div class="calc-line"><span>Extra per year</span><strong id="rvp-o1-yr">$0</strong></div>
+      <div class="calc-line"><span>Extra interest over the loan</span><strong id="rvp-o1-life">$0</strong></div>
+      <p class="rvp-note">Simplest path. You still get the home, but the rate difference is paid every month until you refinance or sell.</p>
+    </div>
+    <div class="rvp-opt">
+      <h3>2. Buy a less expensive home</h3>
+      <div class="num warn" id="rvp-o2-price">$0</div><div class="lbl">Price that keeps your payment</div>
+      <div class="calc-line"><span>Buying power lost</span><strong id="rvp-o2-lost">$0</strong></div>
+      <div class="calc-line"><span>As a percentage</span><strong id="rvp-o2-pct">0%</strong></div>
+      <div class="calc-line"><span>Monthly payment</span><strong id="rvp-o2-pmt">$0</strong></div>
+      <p class="rvp-note">Same payment, smaller home. This is what most buyers do by default when they only shop by payment.</p>
+    </div>
+    <div class="rvp-opt">
+      <h3>3. Buy the rate down permanently</h3>
+      <div class="num good" id="rvp-o3-cost">$0</div><div class="lbl" id="rvp-o3-cost-lbl">Cost of discount points</div>
+      <div class="calc-line"><span>Points needed</span><strong id="rvp-o3-pts">0</strong></div>
+      <div class="calc-line"><span>Payment after buydown</span><strong id="rvp-o3-pmt">$0</strong></div>
+      <div class="calc-line"><span>Monthly savings vs today's rate</span><strong id="rvp-o3-save">$0</strong></div>
+      <div class="calc-line"><span>Break-even if you pay it yourself</span><strong id="rvp-o3-be">0 months</strong></div>
+      <div class="calc-line"><span>Max seller credit for this loan</span><strong id="rvp-o3-cap">$0</strong></div>
+      <div id="rvp-o3-badge"></div>
+      <p class="rvp-note" id="rvp-o3-note">Ask the seller for a credit toward discount points, or pay the points at closing yourself. Either way you get the payment you liked on the home you liked.</p>
+    </div>
+  </div>
+
+  <h2 class="rvp-h2">Same seller credit: price cut or rate buydown?</h2>
+  <p class="rvp-lead" id="rvp-vs-lead">If the seller is willing to give up the same dollars either way, where should those dollars go?</p>
+  <div class="rvp-vs">
+    <div class="rvp-opt" id="rvp-vs-cut">
+      <h3>Seller cuts the price</h3>
+      <div class="num" id="rvp-vs-cut-pmt">$0</div><div class="lbl">Monthly payment</div>
+      <div class="calc-line"><span>New price</span><strong id="rvp-vs-cut-price">$0</strong></div>
+      <div class="calc-line"><span>Rate</span><strong id="rvp-vs-cut-rate">0%</strong></div>
+      <div class="calc-line"><span>Loan amount</span><strong id="rvp-vs-cut-loan">$0</strong></div>
+      <div class="calc-line"><span>Payment drop vs today's rate</span><strong id="rvp-vs-cut-save">$0</strong></div>
+    </div>
+    <div class="rvp-opt" id="rvp-vs-buy">
+      <h3>Seller credits the same amount to points</h3>
+      <div class="num" id="rvp-vs-buy-pmt">$0</div><div class="lbl">Monthly payment</div>
+      <div class="calc-line"><span>Price</span><strong id="rvp-vs-buy-price">$0</strong></div>
+      <div class="calc-line"><span>Rate after buydown</span><strong id="rvp-vs-buy-rate">0%</strong></div>
+      <div class="calc-line"><span>Loan amount</span><strong id="rvp-vs-buy-loan">$0</strong></div>
+      <div class="calc-line"><span>Payment drop vs today's rate</span><strong id="rvp-vs-buy-save">$0</strong></div>
+    </div>
+  </div>
+  <div class="rvp-verdict" id="rvp-verdict"></div>
+
+  <div class="rvp-steps">
+    <h3>How to use a seller credit for a permanent buydown</h3>
+    <ol>
+      <li>Write the offer at the full price with a seller credit toward closing costs and discount points. Sellers often prefer this over a price cut because their net is the same and the sale price supports the appraisal and comps.</li>
+      <li>We lock the rate and price the points the day of the lock. The credit pays the points at closing so the lower rate is permanent for the life of the loan.</li>
+      <li>Check the credit against your loan program's limit shown above. If the buydown costs more than the limit, you can pay the balance yourself or combine a smaller buydown with a smaller price cut.</li>
+      <li>If rates drop later, you can still refinance. Points you paid are not refunded, so compare the break-even period with how long you expect to keep the loan.</li>
+    </ol>
+  </div>
+
+  <p style="text-align:center;margin-top:28px;"><a href="meet-the-team.html" class="btn btn-primary btn-lg">Price a Real Buydown Scenario</a></p>
+</div></section>
+
+<script>
+(function(){
+  function $(id){return document.getElementById(id);}
+  function n(id){var v=parseFloat((($(id)||{}).value+'').replace(/[^0-9.\-]/g,''));return isNaN(v)?0:v;}
+  function usd(v){var r=Math.round(v);return (r<0?'-':'')+'$'+Math.abs(r).toLocaleString();}
+  function sgn(v){var r=Math.round(v);return (r>=0?'+':'-')+'$'+Math.abs(r).toLocaleString();}
+  function pct(v,d){return v.toFixed(d===undefined?3:d).replace(/\.?0+$/,'')+'%';}
+  function set(id,t){var e=$(id);if(e)e.textContent=t;}
+  function k(rate,months){var r=rate/12;return r>0?(r*Math.pow(1+r,months))/(Math.pow(1+r,months)-1):1/months;}
+  var ids=['rvp-price','rvp-down','rvp-down-unit','rvp-rate0','rvp-rate1','rvp-step','rvp-term','rvp-type','rvp-pts','rvp-inc','rvp-tax','rvp-ins','rvp-hoa'];
+  ids.forEach(function(id){var e=$(id);if(e){e.addEventListener('input',calc);e.addEventListener('change',calc);}});
+
+  function calc(){
+    var P0=n('rvp-price'),dpv=n('rvp-down'),dpMode=$('rvp-down-unit').value,
+        r0=n('rvp-rate0')/100,r1=n('rvp-rate1')/100,step=Math.max(0.125,n('rvp-step'))/100,
+        term=Math.max(5,Math.min(40,n('rvp-term')||30)),months=Math.round(term*12),
+        type=$('rvp-type').value,ptsQ=n('rvp-pts'),inc=$('rvp-inc').checked,
+        tax=inc?n('rvp-tax')/100:0,ins=inc?n('rvp-ins'):0,hoa=inc?n('rvp-hoa'):0;
+    if(!P0||P0<10000)return;
+    $('rvp-piti-fields').style.display=inc?'':'none';
+    document.querySelectorAll('.rvp-piti-line').forEach(function(e){e.style.display=inc?'':'none';});
+
+    function loanOf(price){return Math.max(0,dpMode==='pct'?price*(1-dpv/100):price-dpv);}
+    function dpPctOf(price){return dpMode==='pct'?dpv:(price>0?dpv/price*100:0);}
+    function pay(price,rate){var L=loanOf(price),pi=L*k(rate,months);return {loan:L,pi:pi,tax:price*tax/12,ins:ins/12,hoa:hoa,total:pi+price*tax/12+ins/12+hoa};}
+    function priceFor(target,rate){ /* solve total(price)=target; total is linear in price */
+      var kk=k(rate,months),a,b;
+      if(dpMode==='pct'){a=(1-dpv/100)*kk+tax/12;b=ins/12+hoa;}else{a=kk+tax/12;b=-dpv*kk+ins/12+hoa;}
+      return a>0?(target-b)/a:0;
+    }
+
+    var base=pay(P0,r0),today=pay(P0,r1),target=base.total;
+    set('rvp-out-target',usd(target));set('rvp-out-target-lbl','The payment you liked - '+pct(r0*100)+' on '+usd(P0));
+    set('rvp-out-loan',usd(base.loan));set('rvp-out-pi',usd(base.pi));set('rvp-out-tax',usd(base.tax));set('rvp-out-ins',usd(base.ins));set('rvp-out-hoa',usd(base.hoa));
+    set('rvp-out-today',usd(today.total));set('rvp-out-today-lbl','Same home at today\'s rate - '+pct(r1*100));
+    set('rvp-out-today-delta',sgn(today.total-target)+' per month');
+
+    /* ---- Same-payment columns ---- */
+    var rates=[],dir=r1>=r0?1:-1,diff=Math.abs(r1-r0),cnt=Math.floor(diff/step+1e-9);
+    for(var i=0;i<=cnt&&rates.length<7;i++)rates.push(r0+dir*i*step);
+    if(Math.abs(rates[rates.length-1]-r1)>1e-9&&rates.length<8)rates.push(r1);
+    var html='';
+    rates.forEach(function(rt,i){
+      var raw=priceFor(target,rt),price=i===0?P0:Math.round(raw/1000)*1000,p=pay(price,rt),d=price-P0,
+          isToday=Math.abs(rt-r1)<1e-9,
+          cls=i===0?'base':(isToday?'today':''),
+          tag=i===0?'The payment you liked':(isToday?'Today\'s rate':'If rates hit');
+      html+='<div class="rvp-col '+cls+'"><span class="rvp-tag">'+tag+'</span>'+
+        '<div class="rvp-rate">'+pct(rt*100)+' rate</div>'+
+        '<div class="rvp-price">'+usd(price)+'</div><div class="rvp-price-lbl">Purchase price</div>'+
+        '<div class="calc-line"><span>Down payment</span><strong>'+usd(price-p.loan)+' ('+pct(dpPctOf(price),1)+')</strong></div>'+
+        '<div class="calc-line"><span>Loan amount</span><strong>'+usd(p.loan)+'</strong></div>'+
+        '<div class="calc-line"><span>Principal &amp; interest</span><strong>'+usd(p.pi)+'</strong></div>'+
+        (inc?'<div class="calc-line"><span>Tax, insurance, HOA</span><strong>'+usd(p.tax+p.ins+p.hoa)+'</strong></div>':'')+
+        '<div class="calc-line"><span><b>Total payment</b></span><strong>'+usd(p.total)+'</strong></div>'+
+        (i===0?'<div class="rvp-delta pos">Your starting point</div>':'<div class="rvp-delta'+(d>=0?' pos':'')+'">'+(d<0?'Buying power lost: ':'Buying power gained: ')+usd(Math.abs(d))+' ('+pct(Math.abs(d)/P0*100,1)+')</div>')+
+        '</div>';
+    });
+    $('rvp-cols').innerHTML=html;
+    set('rvp-cols-lead','Each column keeps your monthly payment near '+usd(target)+' and shows the purchase price that gets you there as the rate moves in '+pct(step*100)+' steps.');
+
+    /* ---- Option 1: accept the payment ---- */
+    var moDiff=today.total-target;
+    set('rvp-o1-mo',sgn(moDiff));set('rvp-o1-pmt',usd(today.total));set('rvp-o1-yr',sgn(moDiff*12));set('rvp-o1-life',sgn((today.pi-base.pi)*months));
+
+    /* ---- Option 2: cheaper home ---- */
+    var p2=Math.round(priceFor(target,r1)/1000)*1000,pay2=pay(p2,r1);
+    set('rvp-o2-price',usd(p2));set('rvp-o2-lost',usd(P0-p2));set('rvp-o2-pct',pct((P0-p2)/P0*100,1));set('rvp-o2-pmt',usd(pay2.total));
+
+    /* ---- Option 3: permanent buydown ---- */
+    var quarters=(r1-r0)/0.0025,points=Math.max(0,quarters*ptsQ),cost=today.loan*points/100,save=today.total-target,
+        dpP=dpPctOf(P0),capPct,capNote;
+    if(type==='conv'){capPct=dpP<10?3:(dpP<25?6:9);capNote='Conventional: '+capPct+'% of price with '+(dpP<10?'under 10%':(dpP<25?'10% to 25%':'25% or more'))+' down (primary or second home).';}
+    else if(type==='fha'){capPct=6;capNote='FHA: seller may pay up to 6% of the price.';}
+    else if(type==='usda'){capPct=6;capNote='USDA: seller may pay up to 6% of the price.';}
+    else {capPct=4;capNote='VA: concessions capped at 4% of price; reasonable discount points and normal closing costs may be paid by the seller on top of that. Confirm with your loan officer.';}
+    var cap=P0*capPct/100,fits=cost<=cap+0.5;
+    set('rvp-o3-cost',usd(cost));set('rvp-o3-cost-lbl','Cost to get back to '+pct(r0*100));
+    set('rvp-o3-pts',points.toFixed(2).replace(/\.?0+$/,'')+' pts ('+pct(points,2)+' of loan)');
+    set('rvp-o3-pmt',usd(target));set('rvp-o3-save',usd(save)+' / mo');
+    set('rvp-o3-be',save>0?(Math.ceil(cost/save)+' months ('+(cost/save/12).toFixed(1)+' yrs)'):'n/a');
+    set('rvp-o3-cap',usd(cap)+' ('+capPct+'%)');
+    $('rvp-o3-badge').innerHTML=r1<=r0?'<span class="rvp-badge ok">Today\'s rate is already at or below the rate you liked</span>':(fits?'<span class="rvp-badge ok">Fits within the seller credit limit</span>':'<span class="rvp-badge no">Exceeds the limit by '+usd(cost-cap)+' - you would pay that part yourself</span>');
+    set('rvp-o3-note',capNote+' Ask the seller for a credit toward discount points, or pay the points at closing yourself. Either way you get the payment you liked on the home you liked.');
+
+    /* ---- Seller credit: price cut vs buydown ---- */
+    var cut=pay(P0-cost,r1),buy=pay(P0,r0);
+    set('rvp-vs-lead','If the seller is willing to give up '+usd(cost)+' either way, where should those dollars go?');
+    set('rvp-vs-cut-pmt',usd(cut.total));set('rvp-vs-cut-price',usd(P0-cost));set('rvp-vs-cut-rate',pct(r1*100));set('rvp-vs-cut-loan',usd(cut.loan));set('rvp-vs-cut-save',usd(today.total-cut.total)+' / mo');
+    set('rvp-vs-buy-pmt',usd(buy.total));set('rvp-vs-buy-price',usd(P0));set('rvp-vs-buy-rate',pct(r0*100));set('rvp-vs-buy-loan',usd(buy.loan));set('rvp-vs-buy-save',usd(today.total-buy.total)+' / mo');
+    var edge=cut.total-buy.total;
+    $('rvp-vs-cut').classList.toggle('win',edge<0);$('rvp-vs-buy').classList.toggle('win',edge>0);
+    $('rvp-verdict').innerHTML=edge>0
+      ?'<strong>The buydown wins by '+usd(edge)+' per month.</strong> A '+usd(cost)+' price cut only trims the loan a little. The same '+usd(cost)+' spent on discount points drops the rate from '+pct(r1*100)+' to '+pct(r0*100)+' on the whole loan, which is worth '+usd(edge*12)+' a year and '+usd(edge*months)+' over the life of the loan if you keep it to the end.'
+      :(edge<0?'<strong>The price cut wins by '+usd(-edge)+' per month</strong> at this point cost. When points are expensive, a lower price can beat a buydown. Check the break-even above and ask us to price both.':'<strong>It is a tie at these numbers.</strong> Ask us to price both options on the day you lock.');
+  }
+  calc();
+})();
+</script>

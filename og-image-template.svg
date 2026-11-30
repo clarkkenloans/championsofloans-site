@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  OG / social share image template — 1200 x 630
+  Export to PNG before using:
+    • Open in a browser, screenshot at 1200x630, OR
+    • Use an online "SVG to PNG" converter, OR
+    • Inkscape: File > Export > PNG (1200x630), OR
+    • npx: npx svgexport og-image-template.svg og-image.png 1200:630
+  Then upload as /og-image.png and point og:image / twitter:image to it.
+-->
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102966"/>
+      <stop offset="60%" stop-color="#003ca6"/>
+      <stop offset="100%" stop-color="#0c71c3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c97a5e"/>
+      <stop offset="100%" stop-color="#f38d1f"/>
+    </linearGradient>
+    <clipPath id="photoClip"><circle cx="985" cy="315" r="190"/></clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Accent bar -->
+  <rect x="0" y="0" width="14" height="630" fill="url(#accent)"/>
+
+  <!-- Hashtag pill -->
+  <rect x="70" y="120" width="300" height="46" rx="23" fill="rgba(255,255,255,0.16)"/>
+  <text x="92" y="151" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="1">#ChampionsofLoans</text>
+
+  <!-- Headline -->
+  <text x="70" y="245" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="62" font-weight="900" fill="#ffffff">Sacramento's</text>
+  <text x="70" y="315" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="62" font-weight="900" fill="#ffffff">Mortgage Team</text>
+  <text x="70" y="375" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="34" font-weight="600" fill="#dfe7f5">Powered By PRMG Mortgage</text>
+
+  <!-- Sub line -->
+  <text x="70" y="455" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="500" fill="#bfcdec">Ken Clark Jr., Branch Manager · NMLS #225375</text>
+  <text x="70" y="495" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="24" font-weight="500" fill="#bfcdec">FHA · VA · DPA · Jumbo · Non-QM · Refinance</text>
+
+  <!-- Domain chip -->
+  <rect x="70" y="535" width="330" height="52" rx="10" fill="url(#accent)"/>
+  <text x="90" y="570" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff">ChampionsofLoans.com</text>
+
+  <!-- Photo ring + headshot -->
+  <circle cx="985" cy="315" r="200" fill="#ffffff" opacity="0.9"/>
+  <circle cx="985" cy="315" r="196" fill="none" stroke="url(#accent)" stroke-width="8"/>
+  <image href="https://storage.googleapis.com/instapage-user-media/afb4e2f7/65944476-0-66164779.jpeg"
+         xlink:href="https://storage.googleapis.com/instapage-user-media/afb4e2f7/65944476-0-66164779.jpeg"
+         x="795" y="125" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#photoClip)"/>
+</svg>

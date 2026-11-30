@@ -1,0 +1,71 @@
+<section class="page-hero"><div class="container"><span class="eyebrow">Buy Before You Sell</span><h1>Buy Before You Sell</h1><p>Don't lose your dream home because your current one hasn't sold. We'll show you bridge-style and equity strategies to buy first, then sell on your terms.</p><div class="hero-buttons"><a href="meet-the-team.html" class="btn btn-primary btn-lg">Talk to a Specialist</a><a href="tel:9167322340" class="btn btn-outline btn-lg" style="color:#fff;border-color:#fff;">Call (916) 732-2340</a></div></div></section>
+<div class="container"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/">Loan Options</a> / Buy Before You Sell</div></div>
+<section class="section" style="padding-top:10px;"><div class="container prose">
+  <h2>Move up without the timing trap</h2>
+  <ul class="checklist"><li><strong>Make a non-contingent offer</strong> to compete with cash buyers.</li><li><strong>Tap your current equity</strong> for the new down payment, including via the <a href="https://homeequity.prmg.net/account/heloc/register?referrer=827b68a1-c0d9-4972-bb32-8a6821b0de50" target="_blank" rel="noopener">5 Day HELOC</a>.</li><li><strong>Avoid double moves</strong> and temporary housing.</li><li><strong>Sell on your timeline</strong> once you're settled.</li></ul>
+  <p>The right approach depends on your equity, income, and comfort. Let's map out a plan that removes the stress from moving up.</p>
+</div></section>
+
+<section class="section" style="padding-top:8px;" id="bbs-calculator"><div class="container" style="max-width:900px;">
+  <div class="section-head" style="margin-bottom:14px;"><span class="eyebrow">Buy Before Sell Calculator</span><h2>Does the math work for you?</h2></div>
+  <div class="alert-info" role="note" style="margin-bottom:20px;"><strong>Important - please read:</strong> This is a free educational tool that produces estimates only. Any pre-filled rate or figure is an illustrative example, not a rate quote, an offer or advertisement of credit terms, an Annual Percentage Rate (APR), a Loan Estimate, or a commitment to lend. Your actual equity, rate, payment, and eligibility depend on your credit, income, the properties, and full underwriting approval. For personalized numbers, <a href="meet-the-team.html">request a quote from a licensed loan officer</a>. Equal Housing Opportunity. PRMG NMLS #75243.</div>
+  <div id="bbs-calc" class="calc-wrap">
+    <div>
+      <div class="calc-input-group"><label for="bbs-current-value">Current Home Estimated Value ($)</label><input type="number" id="bbs-current-value" value="650000" step="5000" /></div>
+      <div class="calc-input-group"><label for="bbs-current-mortgage">Current Mortgage Balance ($)</label><input type="number" id="bbs-current-mortgage" value="320000" step="1000" /></div>
+      <div class="calc-input-group"><label for="bbs-current-pmt">Current Monthly Payment (principal, interest, taxes, insurance) ($)</label><input type="number" id="bbs-current-pmt" value="2150" step="50" /></div>
+      <div class="calc-input-group"><label for="bbs-new-price">New Home Purchase Price ($)</label><input type="number" id="bbs-new-price" value="950000" step="5000" /></div>
+      <div class="calc-input-group"><label for="bbs-new-down-pct">Down Payment on New Home (%)</label><input type="number" id="bbs-new-down-pct" value="20" step="1" min="0" max="100" /></div>
+      <div class="calc-input-group"><label for="bbs-new-rate">New Home Rate (%)</label><input type="number" id="bbs-new-rate" value="6.25" step="0.125" /></div>
+      <div class="calc-input-group"><label for="bbs-months">Months to Sell Current Home</label><select id="bbs-months"><option value="1">1 month</option><option value="2" selected>2 months</option><option value="3">3 months</option><option value="6">6 months</option></select></div>
+    </div>
+    <div class="calc-results">
+      <div class="calc-headline"><div class="big" id="bbs-out-equity">$0</div><div class="lbl">Available Equity (HELOC max ~85% CLTV)</div></div>
+      <div class="calc-line"><span>Down Payment Needed on New Home</span><strong id="bbs-out-down">$0</strong></div>
+      <div class="calc-line"><span>New Home Monthly Payment (P&amp;I)</span><strong id="bbs-out-newpmt">$0</strong></div>
+      <div class="calc-line"><span>Estimated monthly overlap payments</span><strong id="bbs-out-carry">$0</strong></div>
+      <div class="calc-line"><span>Estimated payments over the overlap period</span><strong id="bbs-out-bridge">$0</strong></div>
+      <div class="calc-line"><span>Equity Headroom After Down Payment</span><strong id="bbs-out-headroom">$0</strong></div>
+      <p class="calc-disclaimer" style="text-align:left;">How the overlap estimate works: it adds the current monthly payment you entered to the new loan's principal and interest only, assuming a 30-year term. It excludes taxes, homeowners insurance, HOA dues and any mortgage insurance on the new home, as well as bridge loan or HELOC costs.</p>
+      <p class="calc-disclaimer" style="text-align:left;">Estimates only. HELOC max CLTV varies by lender (usually 80-90%). Final HELOC amount depends on credit, income, and AVM. The partner program fee is up to 2.4% of your current home's final sale price, with a $9,000 minimum, subject to program terms. Not a commitment to lend.</p>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:24px;"><a href="meet-the-team.html" class="btn btn-primary btn-lg">Get My Personalized Buy-Before-Sell Plan</a></p>
+</div></section>
+<script>
+// Buy Before Sell calculator
+(function(){
+  var ids = ['bbs-current-value','bbs-current-mortgage','bbs-current-pmt','bbs-new-price','bbs-new-down-pct','bbs-new-rate','bbs-months'];
+  function num(v){ v=(v+'').replace(/[^0-9.\-]/g,''); return parseFloat(v) || 0; }
+  function dollars(v){ return '$' + Math.max(0, Math.round(v)).toLocaleString(); }
+  function set(id, val){ var e = document.getElementById(id); if (e) e.textContent = val; }
+  function recalc(){
+    var v = num(document.getElementById('bbs-current-value').value);
+    var m = num(document.getElementById('bbs-current-mortgage').value);
+    var p = num(document.getElementById('bbs-current-pmt').value);
+    var np = num(document.getElementById('bbs-new-price').value);
+    var downPct = num(document.getElementById('bbs-new-down-pct').value) / 100;
+    var rate = num(document.getElementById('bbs-new-rate').value) / 100;
+    var months = num(document.getElementById('bbs-months').value);
+    var heloc85 = Math.max(0, v * 0.85 - m);
+    var down = np * downPct;
+    var loan = Math.max(0, np - down);
+    var r = rate / 12, n = 360;
+    var newPay = r > 0 ? loan * (r * Math.pow(1+r,n)) / (Math.pow(1+r,n) - 1) : 0;
+    var carry = newPay + p;
+    var bridge = carry * months;
+    var headroom = heloc85 - down;
+    set('bbs-out-equity', dollars(heloc85));
+    set('bbs-out-down', dollars(down));
+    set('bbs-out-newpmt', dollars(newPay));
+    set('bbs-out-carry', dollars(carry) + ' / mo');
+    set('bbs-out-bridge', dollars(bridge));
+    set('bbs-out-headroom', dollars(headroom));
+  }
+  ids.forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', recalc); el.addEventListener('change', recalc); }
+  });
+  recalc();
+})();
+</script>
