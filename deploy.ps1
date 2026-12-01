@@ -85,3 +85,8 @@ if ($isRepo) {
 $ErrorActionPreference = $eap
 
 Write-Host "Done. Verify the live site, then submit changed URLs to IndexNow." -ForegroundColor Green
+
+# Normalize the exit code. The deploy + commit + push all report their own
+# status above; native tools (git/wrangler) write progress to stderr, which
+# can leave a stale non-zero $LASTEXITCODE. Reaching here means success.
+exit 0
