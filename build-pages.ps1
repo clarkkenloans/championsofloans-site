@@ -15,40 +15,40 @@ $footer = StripFirstComment ([System.IO.File]::ReadAllText("$root\partials-foote
 
 # slug | title | description | jsonld-extra (raw <script> or empty)
 $PAGES = @(
-  @{slug='fha-loans'; title='FHA Loans | #ChampionsofLoans Team | PRMG'; desc='FHA loans with the #ChampionsofLoans Team Powered By PRMG Mortgage. 3.5% down, credit from 580, gift funds and DPA allowed. Apply online with Ken Clark Jr. and team.'},
+  @{slug='fha-loans'; title='FHA Loans | #ChampionsofLoans Team | PRMG'; desc='FHA loans with the #ChampionsofLoans Team Powered By PRMG Mortgage. 3.5% down, credit from 580, gift funds and DPA allowed. Apply online with Ken Clark Jr.'},
   @{slug='va-loans'; title='VA Loans | #ChampionsofLoans Team | PRMG'; desc='VA loans for veterans and active-duty service members: $0 down for eligible borrowers, no PMI, competitive rates. #ChampionsofLoans Team, PRMG Mortgage.'},
-  @{slug='refinance'; title='Refinance Your Mortgage | #ChampionsofLoans Team | PRMG'; desc='Refinance options - lower your payment, shorten your term, or take cash out. Run the numbers and refinance with the #ChampionsofLoans Team Powered By PRMG Mortgage.'},
+  @{slug='refinance'; title='Refinance Your Mortgage | #ChampionsofLoans Team | PRMG'; desc='Refinance options: lower your payment, shorten your term, or take cash out. Refinance with the #ChampionsofLoans Team, PRMG Mortgage.'},
   @{slug='conventional-loans'; title='Conventional Loans | #ChampionsofLoans Team | PRMG'; desc='Conventional and conforming loans from 3% down, plus the 2027 conforming loan limits ($855,400 baseline). #ChampionsofLoans Team, PRMG Mortgage.'},
-  @{slug='usda-loans'; title='USDA Loans | #ChampionsofLoans Team | PRMG'; desc='USDA $0-down loans for eligible rural and suburban areas nationwide. Flexible credit and competitive terms from the #ChampionsofLoans Team Powered By PRMG Mortgage.'},
+  @{slug='usda-loans'; title='USDA Loans | #ChampionsofLoans Team | PRMG'; desc='USDA $0-down loans for eligible rural and suburban areas nationwide. Flexible credit and competitive terms. #ChampionsofLoans Team, PRMG Mortgage.'},
   @{slug='jumbo-loans'; title='Jumbo Loans | #ChampionsofLoans Team | PRMG'; desc='Jumbo and high-balance financing above the 2027 conforming limits ($855,400 baseline in the Sacramento area). #ChampionsofLoans Team, PRMG.'},
-  @{slug='renovation-loans'; title='Renovation Loans (FHA 203k, HomeStyle) | #ChampionsofLoans Team | PRMG'; desc='Renovation loans: FHA 203k, Conventional HomeStyle, and VA Alteration. Finance the home and the rehab in one loan. #ChampionsofLoans Team, PRMG.'},
-  @{slug='bank-statement-loans'; title='Bank Statement Loans for Self-Employed | #ChampionsofLoans Team | PRMG'; desc='Bank statement loans for self-employed borrowers. Qualify on 12-24 months of deposits, not tax returns. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
+  @{slug='renovation-loans'; title='Renovation Loans: FHA 203k & HomeStyle | PRMG'; desc='Renovation loans: FHA 203k, Conventional HomeStyle, and VA Alteration. Finance the home and the rehab in one loan. #ChampionsofLoans Team, PRMG.'},
+  @{slug='bank-statement-loans'; title='Bank Statement Loans for Self-Employed | PRMG'; desc='Bank statement loans for self-employed borrowers. Qualify on 12-24 months of deposits, not tax returns. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
   @{slug='dscr-loans'; title='DSCR Investment Property Loans | PRMG'; desc='DSCR loans for real estate investors - qualify on rental cash flow, not personal income. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
   @{slug='non-qm'; title='Non-QM Loans | #ChampionsofLoans Team | PRMG'; desc='Non-QM mortgage options for self-employed, investors, and unique income: bank statement, 1099, DSCR, asset-based, and interest-only. PRMG Mortgage.'},
   @{slug='construction-loans'; title='Construction Loans | #ChampionsofLoans Team | PRMG'; desc='Construction and build financing from the #ChampionsofLoans Team Powered By PRMG Mortgage. Talk to a specialist about your project.'},
   @{slug='investment-property-loans'; title='Investment Property Loans | PRMG'; desc='Investment property financing - conventional, DSCR, and portfolio strategies for investors. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
   @{slug='buy-before-you-sell'; title='Buy Before You Sell | #ChampionsofLoans Team | PRMG'; desc='Buy your next home before selling your current one. Free Buy Before You Sell calculator plus bridge, HELOC, and partner paths. #ChampionsofLoans Team, PRMG.'},
-  @{slug='buy-a-home'; title='Buy a Home | #ChampionsofLoans Team | PRMG'; desc='Everything you need to buy a home: pre-approval, loan options, down payment assistance, and calculators from the #ChampionsofLoans Team Powered By PRMG Mortgage.'},
-  @{slug='about'; title='About the Branch | #ChampionsofLoans Team Powered By PRMG Mortgage'; desc='About the #ChampionsofLoans Team Powered By PRMG in Sacramento. Voted Best Mortgage Company in Sacramento (Gold) 2023-2026. Led by Ken Clark Jr., NMLS #225375.'},
-  @{slug='contact'; title='Contact | #ChampionsofLoans Team Powered By PRMG Mortgage | Sacramento'; desc='Contact the #ChampionsofLoans Team Powered By PRMG Mortgage in Sacramento. Call (916) 732-2340, visit 1545 River Park Drive, or apply online.'},
+  @{slug='buy-a-home'; title='Buy a Home | #ChampionsofLoans Team | PRMG'; desc='Everything you need to buy a home: pre-approval, loan options, down payment assistance, and calculators. #ChampionsofLoans Team, PRMG Mortgage.'},
+  @{slug='about'; title='About the Branch | #ChampionsofLoans Team | PRMG'; desc='About the #ChampionsofLoans Team Powered By PRMG in Sacramento. Voted Best Mortgage Company in Sacramento (Gold) 2023-2026. Led by Ken Clark Jr., NMLS #225375.'},
+  @{slug='contact'; title='Contact | #ChampionsofLoans Team | PRMG Sacramento'; desc='Contact the #ChampionsofLoans Team Powered By PRMG Mortgage in Sacramento. Call (916) 732-2340, visit 1545 River Park Drive, or apply online.'},
   @{slug='reviews'; title='Reviews | #ChampionsofLoans Team Powered By PRMG Mortgage'; desc='5.0 stars across Google reviews. See why the #ChampionsofLoans Team Powered By PRMG Mortgage was voted Best Mortgage Company in Sacramento four years running.'},
-  @{slug='faq'; title='Mortgage FAQ | #ChampionsofLoans Team | PRMG'; desc='Answers to common mortgage questions: down payment, credit scores, self-employed loans, DPA, timelines, and more. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
+  @{slug='faq'; title='Mortgage FAQ | #ChampionsofLoans Team | PRMG'; desc='Answers to common mortgage questions: down payment, credit scores, self-employed loans, DPA, timelines, and more. #ChampionsofLoans Team, PRMG Mortgage.'},
   @{slug='blog'; title='Mortgage Blog | #ChampionsofLoans Team | PRMG'; desc='Mortgage tips, rate updates, and down payment assistance news from the #ChampionsofLoans Team Powered By PRMG Mortgage in Sacramento.'},
-  @{slug='disclosures'; title='Disclosures & Licensing | #ChampionsofLoans Team Powered By PRMG Mortgage'; desc='Full legal, licensing, accessibility, and consent disclosures for the #ChampionsofLoans Team Powered By PRMG Mortgage. PRMG NMLS #75243, Branch NMLS #1858803.'},
+  @{slug='disclosures'; title='Disclosures & Licensing | #ChampionsofLoans Team | PRMG'; desc='Full legal, licensing, accessibility, and consent disclosures for the #ChampionsofLoans Team Powered By PRMG Mortgage. PRMG NMLS #75243, Branch NMLS #1858803.'},
   @{slug='calculators'; title='Mortgage Calculators | #ChampionsofLoans Team | PRMG'; desc='Free mortgage calculators: payment, affordability, buying power, and refinance savings. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
-  @{slug='buying-power'; title='Buying Power Calculator | #ChampionsofLoans Team | PRMG'; desc='Estimate your home buying power with our state-aware calculator. See your max purchase price and monthly payment. #ChampionsofLoans Team Powered By PRMG Mortgage.'},
-  @{slug='rate-vs-price'; title='Rate vs Price Calculator: Seller Credit & Buydown | PRMG'; desc='Rates went up? See what the same payment buys at today''s rate, what the higher rate costs each month, and how a seller credit or discount points can buy the rate back down permanently.'},
+  @{slug='buying-power'; title='Buying Power Calculator | #ChampionsofLoans Team | PRMG'; desc='Estimate your home buying power with our state-aware calculator. See your max purchase price and monthly payment. #ChampionsofLoans Team, PRMG Mortgage.'},
+  @{slug='rate-vs-price'; title='Rate vs Price Calculator: Seller Credit & Buydown | PRMG'; desc='Rates went up? See what the same payment buys at today''s rate and how a seller credit or discount points can buy the rate back down permanently.'},
   @{slug='dpa-finder'; title='Down Payment Assistance Finder | Sacramento | PRMG'; desc='Free 2-minute California down payment assistance check: CalHFA, GSFA, Chenoa, and city programs. No credit pull. #ChampionsofLoans Team, PRMG.'},
-  @{slug='mortgage-advisor-sacramento'; title='Mortgage Advisor in Sacramento, CA | #ChampionsofLoans Team | PRMG'; desc='Local Sacramento mortgage advisors. FHA, VA, down payment assistance, jumbo, and refinance. Voted Best Mortgage Company in Sacramento (Gold) 2023-2026. PRMG Mortgage.'},
-  @{slug='mortgage-advisor-roseville'; title='Mortgage Advisor in Roseville, CA | #ChampionsofLoans Team | PRMG'; desc='Roseville mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. FHA, VA, DPA, jumbo, and refinance in Placer County.'},
-  @{slug='mortgage-advisor-elk-grove'; title='Mortgage Advisor in Elk Grove, CA | #ChampionsofLoans Team | PRMG'; desc='Elk Grove mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. First-time buyer programs, FHA, VA, and down payment assistance.'},
-  @{slug='mortgage-advisor-folsom'; title='Mortgage Advisor in Folsom, CA | #ChampionsofLoans Team | PRMG'; desc='Folsom mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. FHA, VA, jumbo, and refinance in El Dorado and Sacramento counties.'},
-  @{slug='mortgage-advisor-woodland'; title='Mortgage Advisor in Woodland, CA | #ChampionsofLoans Team | PRMG'; desc='Woodland mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. FHA, VA, USDA, and down payment assistance in Yolo County.'},
-  @{slug='mortgage-advisor-davis'; title='Mortgage Advisor in Davis, CA | #ChampionsofLoans Team | PRMG'; desc='Davis mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. First-time buyer, FHA, VA, jumbo, and refinance in Yolo County.'},
-  @{slug='dpa-sacramento-county'; title='Sacramento County Down Payment Assistance (2026 Guide) | PRMG'; desc='Down payment assistance for Sacramento County buyers: CalHFA MyHome, Dream For All, GSFA, Chenoa, and local SHRA options. Check your eligibility free.'},
+  @{slug='mortgage-advisor-sacramento'; title='Mortgage Advisor in Sacramento, CA | PRMG'; desc='Local Sacramento mortgage advisors. FHA, VA, down payment assistance, jumbo, and refinance. Voted Best Mortgage Company in Sacramento 2023-2026. PRMG Mortgage.'},
+  @{slug='mortgage-advisor-roseville'; title='Mortgage Advisor in Roseville, CA | PRMG'; desc='Roseville mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. FHA, VA, DPA, jumbo, and refinance in Placer County.'},
+  @{slug='mortgage-advisor-elk-grove'; title='Mortgage Advisor in Elk Grove, CA | PRMG'; desc='Elk Grove mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. First-time buyer programs, FHA, VA, and down payment assistance.'},
+  @{slug='mortgage-advisor-folsom'; title='Mortgage Advisor in Folsom, CA | PRMG'; desc='Folsom mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. FHA, VA, jumbo, and refinance in El Dorado and Sacramento counties.'},
+  @{slug='mortgage-advisor-woodland'; title='Mortgage Advisor in Woodland, CA | PRMG'; desc='Woodland mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. FHA, VA, USDA, and down payment assistance in Yolo County.'},
+  @{slug='mortgage-advisor-davis'; title='Mortgage Advisor in Davis, CA | PRMG'; desc='Davis mortgage advisors with the #ChampionsofLoans Team Powered By PRMG Mortgage. First-time buyer, FHA, VA, jumbo, and refinance in Yolo County.'},
+  @{slug='dpa-sacramento-county'; title='Sacramento County Down Payment Assistance | PRMG'; desc='Down payment assistance for Sacramento County buyers: CalHFA MyHome, Dream For All, GSFA, Chenoa, and local SHRA options. Check your eligibility free.'},
   @{slug='dpa-placer-county'; title='Placer County Down Payment Assistance (2026 Guide) | PRMG'; desc='Down payment help for Placer County buyers in Roseville, Rocklin, Lincoln, and Auburn: CalHFA, GSFA, Chenoa, and USDA. Check your eligibility free.'},
   @{slug='dpa-el-dorado-county'; title='El Dorado County Down Payment Assistance 2026 | PRMG'; desc='Down payment help for El Dorado County buyers in EDH, Placerville, and Cameron Park: CalHFA, GSFA, Chenoa, and USDA rural. Check eligibility free.'},
-  @{slug='calhfa-dream-for-all'; title='CalHFA Dream For All: Prepare for the Next Round | PRMG'; desc='How the CalHFA Dream For All shared appreciation loan works, who qualifies, and the exact steps to be ready when the next lottery round opens. Sacramento lender.'},
+  @{slug='calhfa-dream-for-all'; title='CalHFA Dream For All: Prepare for the Next Round | PRMG'; desc='How the CalHFA Dream For All shared appreciation loan works, who qualifies, and the steps to be ready when the next round opens. Sacramento lender.'},
   @{slug='calhfa-myhome'; title='CalHFA MyHome Assistance Program Explained | PRMG'; desc='How CalHFA MyHome down payment assistance works: the deferred second loan, eligibility, income limits, and how to pair it with an FHA or conventional loan.'},
   @{slug='dpa-yolo-county'; title='Yolo County Down Payment Assistance (2026 Guide) | PRMG'; desc='Down payment help for Yolo County buyers in Woodland, Davis, West Sacramento, and Winters: CalHFA, GSFA, Chenoa, and USDA rural. Check eligibility free.'},
   @{slug='gsfa-platinum-vs-calhfa-myhome'; title='GSFA Platinum vs CalHFA MyHome: Which DPA Wins? | PRMG'; desc='GSFA Platinum vs CalHFA MyHome compared: first-time rules, grant vs deferred loan, income limits, amounts, and how to choose the right down payment assistance.'},
@@ -81,7 +81,7 @@ function Bc($name,$url){ @{ '@type'='BreadcrumbList'; itemListElement=@(
   @{'@type'='ListItem';position=1;name='Home';item='https://championsofloans.com/'},
   @{'@type'='ListItem';position=2;name=$name;item=$url} ) } }
 function Get-PageSchema($slug,$title){
-  $url = "https://championsofloans.com/$slug.html"
+  $url = "https://championsofloans.com/$slug"
   $place='Sacramento, CA'; $icbm='38.6004;-121.4353'; $graph=@()
   if($CITYINFO.ContainsKey($slug)){
     $ci=$CITYINFO[$slug]; $place=$ci.city+', CA'; $icbm=("{0};{1}" -f $ci.lat,$ci.lng)
@@ -145,10 +145,10 @@ foreach($p in $PAGES){
 <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>$($p.title)</title>
 <meta name="description" content="$($p.desc)" />
-<link rel="canonical" href="https://championsofloans.com/$slug.html" />
+<link rel="canonical" href="https://championsofloans.com/$slug" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="geo.region" content="US-CA" /><meta name="geo.placename" content="$geoPlace" /><meta name="ICBM" content="$icbm" />
-<meta property="og:title" content="$($p.title)" /><meta property="og:description" content="$($p.desc)" /><meta property="og:type" content="website" /><meta property="og:url" content="https://championsofloans.com/$slug.html" /><meta property="og:image" content="$ogimg" />
+<meta property="og:title" content="$($p.title)" /><meta property="og:description" content="$($p.desc)" /><meta property="og:type" content="website" /><meta property="og:url" content="https://championsofloans.com/$slug" /><meta property="og:image" content="$ogimg" />
 <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="$ogimg" />
 <link rel="icon" href="https://www.prmg.net/wp-content/uploads/2022/11/cropped-PRMG-Social-Share-Affinity-Logo-Full-Color-32x32.png" sizes="32x32" />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
